@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-entsog-gas",
+  "version": "0.1.0",
+  "description": "entsog-gas -- European gas transmission network data from the ENTSOG Transparency Platform (ENTSOG, the European Network of Transmission System Operators for Gas). Keyless, live call per request, no store.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-entsog-gas": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "entsog-gas"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-entsog-gas.git"
+  },
+  "mcpName": "io.github.pipeworx-io/entsog-gas",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "entsog-gas",
+    "gatewaySlug": "entsog-gas",
+    "sourceHash": "v1-cc8b29fb9b99e104c4c93a905fd5dfe7590af93fae78d187674a89ae171f2a5b",
+    "sourceCommit": "1878db6213c0fc7ba21cc9522dfc6ff336a98b84"
+  }
+}
